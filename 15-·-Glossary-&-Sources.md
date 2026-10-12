@@ -22,18 +22,6 @@
 
 ## Transcript mapping
 
-| Source video time (approx.) | Wiki pages |
-|---|---|
-| 00:00–05:55 — prototype, design and sizing | [[01-Scenario-and-Requirements]], [[02-Architecture-Overview]] |
-| 05:58–10:55 — authentication and limits | [[03-Identity-Gateway-and-Limits]] |
-| 10:56–13:59 — input/output guardrails | [[04-AI-Guardrails-and-Safety]] |
-| 14:00–17:12 — semantic cache | [[06-Semantic-Caching]] |
-| 17:13–21:03 — data freshness / CDC | [[07-RAG-and-Data-Freshness]] |
-| 21:04–23:14 — human escalation | [[08-Agent-Tools-and-Human-Handoff]] |
-| 23:15–30:05 — model routing and cost | [[05-Routing-and-Model-Selection]] |
-| 30:06–35:15 — provider failure, queuing | [[09-Model-Gateway-and-Resilience]] |
-| 35:16–39:15 — observability | [[10-Observability-and-Evaluation]] |
-| 39:16–42:55 — delivery, scaling and streaming | [[11-Deployment-Scaling-and-Recovery]] |
 
 ## Source quality and editorial clarifications
 
